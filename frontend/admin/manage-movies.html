@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Movies | CineSmart Admin</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-admin-page="movies">
+
+    <aside class="sidebar">
+        <a href="../index.html" class="logo">Cine<span>Smart.</span></a>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="manage-movies.html" class="active">🎬 Manage Movies</a>
+        <a href="manage-shows.html">🕒 Manage Shows</a>
+        <a href="manage-bookings.html">🎟️ Manage Bookings</a>
+        <div class="sidebar-footer">
+            <a href="../index.html">← Back to Site</a>
+            <button type="button" class="sidebar-btn" id="adminLogoutBtn">🚪 Logout</button>
+        </div>
+    </aside>
+
+    <main class="main">
+        <div class="main-header">
+            <h1>Manage Movies</h1>
+            <span class="admin-badge">Movie Catalogue</span>
+        </div>
+
+        <div class="card">
+            <h3>Add / Update Movie</h3>
+            <form id="addMovieForm" class="form-grid">
+                <input type="text" id="mTitle" placeholder="Movie Title" required>
+                <input type="text" id="mGenre" placeholder="Genre (e.g. Action • Thriller)" required>
+                <input type="text" id="mLang" placeholder="Language (e.g. Hindi)" required>
+                <input type="text" id="mDuration" placeholder="Duration (e.g. 2h 30m)" required>
+                <input type="number" step="0.1" min="0" max="10" id="mRating" placeholder="Rating (e.g. 8.5)" required>
+                <input type="url" id="mPoster" placeholder="Poster URL (optional)">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="mTrending">
+                    Trending on Home
+                </label>
+                <div style="display:flex;gap:8px;align-items:center;">
+                    <button type="submit" class="btn" id="movieSubmitBtn">+ Add Movie</button>
+                    <button type="button" class="btn-sm-edit" id="cancelMovieEditBtn" style="display:none;">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h3>Movie Catalogue</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Genre</th>
+                        <th>Language</th>
+                        <th>Duration</th>
+                        <th>Rating</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="movieTable">
+                    <tr><td colspan="6" style="text-align:center;color:#888;">Loading...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script type="module" src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body data-page="login" class="auth-page">
+
+    <div class="auth-box">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+        <p class="subtitle">Welcome back! Sign in to manage your bookings.</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit-btn">Login →</button>
+            <p class="msg" id="errorMsg"></p>
+        </form>
+
+        <div class="demo-hints">
+            <div class="demo-hints-title">Demo Accounts (Click to Autofill)</div>
+            <div>Customer: <code>aarav@cinesmart.com</code> / <code>user123</code></div>
+            <div>Admin: <code>admin@cinesmart.com</code> / <code>admin123</code></div>
+            <div class="demo-actions">
+                <button type="button" class="demo-chip" data-email="aarav@cinesmart.com" data-password="user123">Fill Customer</button>
+                <button type="button" class="demo-chip" data-email="admin@cinesmart.com" data-password="admin123">Fill Admin</button>
+            </div>
+        </div>
+
+        <div class="links">
+            Don't have an account? <a href="register.html">Sign Up</a><br><br>
+            <a href="index.html" style="font-size:12px;color:#888;">← Back to Home</a>
+        </div>
+    </div>
+
+    <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

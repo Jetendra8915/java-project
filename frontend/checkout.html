@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/booking.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="index.html#recommendations">Recommendations</a>
+            <a href="index.html#food">Food &amp; Drinks</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="booking-container">
+        <div class="breadcrumb" style="padding:0;margin-bottom:24px;">
+            <a href="index.html">Home</a> /
+            <a href="movies.html">Movies</a> /
+            <a href="seat-selection.html">Seats</a> /
+            Checkout
+        </div>
+
+        <section class="page-title-block">
+            <h1>Complete Your <span>Booking.</span></h1>
+            <p>Review your tickets, add your favourite snacks and enjoy CineSmart rewards.</p>
+        </section>
+
+        <div class="auth-warning-banner" id="authBanner" style="display:none;">
+            <span>🔒 Sign in to your CineSmart account to redeem reward points and confirm your tickets.</span>
+            <a href="login.html?redirect=checkout.html" class="btn btn-primary">Login to Continue →</a>
+        </div>
+
+        <div class="checkout-layout">
+            <div class="left-column">
+                <section class="checkout-card">
+                    <div class="card-heading">
+                        <h2>Movie Details</h2>
+                        <span class="step-label">STEP 01</span>
+                    </div>
+                    <div class="checkout-movie-details">
+                        <img id="moviePoster" class="checkout-movie-poster" src="/assets/posters/fallback-poster.svg" alt="Movie poster">
+                        <div class="checkout-movie-info">
+                            <h3 id="movieName">Loading movie...</h3>
+                            <p id="theatreName"></p>
+                            <p id="movieDate"></p>
+                            <p id="movieTime"></p>
+                            <p id="movieSeats"></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="checkout-card">
+                    <div class="card-heading">
+                        <h2>🍿 Food &amp; Drinks</h2>
+                        <span class="step-label">STEP 02</span>
+                    </div>
+                    <p class="food-intro">
+                        Add your favourite snacks to your booking.
+                        Your food order will be included in the final bill.
+                    </p>
+                    <div class="food-grid" id="foodGrid"></div>
+                </section>
+
+                <section class="checkout-card rewards-card">
+                    <div class="card-heading">
+                        <h2>⭐ CineSmart Rewards</h2>
+                        <span class="step-label">STEP 03</span>
+                    </div>
+                    <div class="points-display">
+                        <div>
+                            <p>Your available reward points</p>
+                            <h3 id="availablePoints">0 Points</h3>
+                        </div>
+                        <div>
+                            <p>Redemption value</p>
+                            <h3>₹20 / 100 Points</h3>
+                        </div>
+                    </div>
+                    <p class="reward-description">
+                        Redeem 100 points for ₹20 off your booking.
+                        Points can be redeemed in multiples of 100.
+                    </p>
+                    <div class="reward-action">
+                        <label for="useRewards">Use my reward points</label>
+                        <input type="checkbox" id="useRewards">
+                    </div>
+                    <p class="reward-message" id="rewardMessage">Redeem your points at checkout.</p>
+                </section>
+            </div>
+
+            <aside class="right-column">
+                <section class="checkout-card">
+                    <h2 class="bill-heading">Booking Summary</h2>
+
+                    <div class="bill-row"><span>Ticket price</span><span id="ticketAmount">₹0</span></div>
+                    <div class="bill-row"><span>Food &amp; Drinks</span><span id="foodAmount">₹0</span></div>
+                    <div class="bill-row"><span>Convenience fee</span><span id="convenienceFee">₹0</span></div>
+                    <div class="bill-row"><span>GST (18% on convenience fee)</span><span id="taxAmount">₹0</span></div>
+                    <div class="bill-row"><span>Reward discount</span><span class="discount" id="rewardDiscount">- ₹0</span></div>
+
+                    <hr class="bill-divider">
+
+                    <div class="bill-row total-row"><span>Total Amount</span><span id="grandTotal">₹0</span></div>
+
+                    <hr class="bill-divider">
+
+                    <h3 class="payment-heading">Payment Method</h3>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="UPI" checked>
+                        <span>📱 UPI Payment (Demo)</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="Card">
+                        <span>💳 Card Payment (Demo)</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="Demo">
+                        <span>🧪 Demo Payment</span>
+                    </label>
+
+                    <p class="payment-note">
+                        This is a project demonstration. No real money will be charged.
+                    </p>
+
+                    <button type="button" class="btn btn-primary pay-btn" id="confirmButton">
+                        Confirm Demo Booking →
+                    </button>
+
+                    <p class="error-message" id="errorMessage"></p>
+
+                    <a href="seat-selection.html" class="back-link" id="backToSeatsLink">
+                        ← Back to Seat Selection
+                    </a>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="copyright" style="border-top:none;margin-top:0;padding-top:0;">
+            © 2026 CineSmart. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script type="module" src="/js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSmart | Book Your Movie Experience</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="home">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="#recommendations">Recommendations</a>
+            <a href="#food">Food &amp; Drinks</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">YOUR NEXT MOVIE EXPERIENCE</span>
+            <h1>
+                Movies Made<br>
+                <span>Smarter.</span>
+            </h1>
+            <p>
+                Discover movies you'll love, find the perfect seats,
+                pre-order your favourite snacks and enjoy a smarter
+                cinema experience with CineSmart.
+            </p>
+            <div class="hero-info">
+                <span>🎬 Smart Recommendations</span>
+                <span>⭐ Premium 3D Seat View</span>
+                <span>🎟️ Easy Booking</span>
+            </div>
+            <div class="hero-actions">
+                <a href="movies.html" class="btn btn-primary">Explore Movies →</a>
+                <a href="#recommendations" class="btn btn-outline">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="movieSearch" placeholder="Search movies by name, genre...">
+            <button type="button" class="btn btn-primary" id="searchBtn">Search</button>
+        </div>
+    </section>
+
+    <section class="section" id="movies">
+        <div class="section-heading">
+            <h2>Trending Movies</h2>
+            <a href="movies.html">View All Movies →</a>
+        </div>
+
+        <div class="genres">
+            <button type="button" class="genre active" data-genre="All">All</button>
+            <button type="button" class="genre" data-genre="Action">Action</button>
+            <button type="button" class="genre" data-genre="Drama">Drama</button>
+            <button type="button" class="genre" data-genre="Sci-Fi">Sci-Fi</button>
+            <button type="button" class="genre" data-genre="Comedy">Comedy</button>
+            <button type="button" class="genre" data-genre="Thriller">Thriller</button>
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+            <p class="loading-state">Loading trending movies...</p>
+        </div>
+
+        <p id="noMovies" style="display:none; color:#aaa; margin-top:20px;">
+            No matching movies found.
+        </p>
+    </section>
+
+    <section class="recommendation" id="recommendations">
+        <div>
+            <span class="tag">SMART FEATURE</span>
+            <h2>Not Sure What to Watch?</h2>
+            <p>
+                Tell CineSmart your mood and favourite genre.
+                Our smart recommendation engine will help you
+                discover movies and seats that match your interests.
+            </p>
+        </div>
+        <a href="movies.html" class="btn btn-primary">Find My Movie →</a>
+    </section>
+
+    <section class="food-section" id="food">
+        <div>
+            <span class="tag">CINEMA COMFORT</span>
+            <h2>Your Movie. Your Snacks.</h2>
+            <p>
+                Why wait in long queues? Pre-order popcorn,
+                beverages and your favourite snacks while
+                booking your movie tickets.
+            </p>
+            <br>
+            <a href="movies.html" class="btn btn-primary">Explore Experience →</a>
+        </div>
+        <div class="food-icon-large">🍿🥤</div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+                <p>
+                    Making movie booking smarter,<br>
+                    simpler and more enjoyable.
+                </p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html">Movies</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 CineSmart. All Rights Reserved.</div>
+    </footer>
+
+    <script type="module" src="/js/movies.js"></script>
+</body>
+</html>

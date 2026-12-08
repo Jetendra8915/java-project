@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Seats | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/booking.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="index.html#recommendations">Recommendations</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="booking-container">
+        <div class="breadcrumb" style="padding:0;margin-bottom:24px;">
+            <a href="index.html">Home</a> /
+            <a href="movies.html">Movies</a> /
+            <a href="movie-details.html">Movie Details</a> /
+            Seat Selection
+        </div>
+
+        <section class="page-title-block">
+            <h1>Select Your <span>Seats.</span></h1>
+            <p>
+                Choose your favourite seats and enjoy your movie
+                with CineSmart's smart seat recommendation and 3D auditorium view.
+            </p>
+        </section>
+
+        <section class="movie-info-bar">
+            <div>
+                <h2 id="movieName">Loading...</h2>
+                <p id="movieGenre">CineSmart Cinema Experience</p>
+                <p id="theatreName"></p>
+            </div>
+            <div>
+                <label for="bookingDate" style="font-size:12px;color:#aaa;display:block;margin-bottom:8px;">
+                    Select Date
+                </label>
+                <input
+                    type="date"
+                    id="bookingDate"
+                    style="padding:10px;background:#20202a;color:white;border:1px solid #444;border-radius:6px;"
+                >
+            </div>
+        </section>
+
+        <h2 class="section-title">Select Showtime</h2>
+        <div class="showtimes" id="showtimesContainer"></div>
+
+        <section class="seat-card">
+            <div class="seat-card-heading">
+                <h2>Choose Your Seats</h2>
+                <p>Maximum 6 seats per booking</p>
+            </div>
+
+            <div class="legend">
+                <div class="legend-item"><div class="legend-box legend-available"></div>Available</div>
+                <div class="legend-item"><div class="legend-box legend-selected"></div>Selected</div>
+                <div class="legend-item"><div class="legend-box legend-occupied"></div>Occupied</div>
+                <div class="legend-item"><div class="legend-box legend-premium"></div>Premium</div>
+            </div>
+
+            <div class="screen">SCREEN THIS WAY</div>
+
+            <div class="seat-layout" id="seatLayout"></div>
+
+            <div class="price-note" id="priceNote"></div>
+
+            <div class="smart-box">
+                <h3>✨ Smart Seat Recommendation &amp; 3D View</h3>
+                <p>
+                    Let CineSmart suggest available seats near the
+                    centre of the screen, or preview your exact viewing angle in 3D.
+                </p>
+                <div class="smart-actions">
+                    <button type="button" class="smart-btn" id="recommendBtn">Recommend Seats</button>
+                    <button type="button" class="smart-btn-3d" id="preview3dBtn">🎥 Preview 3D Seat View</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-summary">
+            <h2>Booking Summary</h2>
+
+            <div class="summary-row"><span>Movie</span><span id="summaryMovie">-</span></div>
+            <div class="summary-row"><span>Theatre</span><span id="summaryTheatre">-</span></div>
+            <div class="summary-row"><span>Date</span><span id="summaryDate">-</span></div>
+            <div class="summary-row"><span>Showtime</span><span id="summaryTime">-</span></div>
+            <div class="summary-row"><span>Selected Seats</span><span class="selected-seats" id="summarySeats">None</span></div>
+            <div class="summary-row"><span>Number of Seats</span><span id="seatCount">0</span></div>
+
+            <hr class="summary-divider">
+
+            <div class="summary-row"><span>Ticket Total</span><span id="ticketTotal">₹0</span></div>
+            <div class="summary-row total-row"><span>Total Amount</span><span id="grandTotal">₹0</span></div>
+
+            <div class="continue-area">
+                <p>Your selected seats will be verified and locked at checkout.</p>
+                <button type="button" class="btn btn-primary continue-btn" id="continueButton" disabled>
+                    Continue to Checkout →
+                </button>
+            </div>
+
+            <p class="error-message" id="errorMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright" style="border-top:none;margin-top:0;padding-top:0;">
+            © 2026 CineSmart. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script type="module" src="/js/seats.js"></script>
+</body>
+</html>

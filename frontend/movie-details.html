@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Details | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/movies.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html" class="active">Movies</a>
+            <a href="index.html#recommendations">Recommendations</a>
+            <a href="index.html#food">Food &amp; Drinks</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> /
+        <a href="movies.html">Movies</a> /
+        Movie Details
+    </div>
+
+    <main class="movie-container">
+        <section class="movie-main">
+            <div class="poster">
+                <img id="moviePoster" src="/assets/posters/fallback-poster.svg" alt="Movie poster">
+            </div>
+
+            <div class="movie-info">
+                <span class="tag">CINESMART MOVIE EXPERIENCE</span>
+                <h1 id="movieTitle">Loading Movie...</h1>
+
+                <div class="movie-meta-row">
+                    <span class="rating-text" id="movieRating">⭐ 8.5/10</span>
+                    <span id="movieGenre">Genre</span>
+                    <span id="movieDuration">Duration</span>
+                    <span id="movieLanguage">Language</span>
+                </div>
+
+                <p class="movie-description" id="movieDescription">
+                    Loading movie details and showtimes...
+                </p>
+
+                <div class="movie-actions">
+                    <a href="movies.html" class="btn btn-outline">← Back to Movies</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Book Your Tickets</h2>
+                    <p style="color:#a4a4b0;font-size:13px;margin-top:6px;">Select your preferred theatre, date and showtime.</p>
+                </div>
+            </div>
+
+            <div class="booking-box">
+                <h3>1. Select Theatre</h3>
+                <div class="theatre-list" id="theatreList">
+                    <p style="color:#a4a4b0;font-size:13px;">Loading theatres...</p>
+                </div>
+            </div>
+
+            <div class="booking-box">
+                <h3>2. Select Date</h3>
+                <div class="date-controls">
+                    <input type="date" id="bookingDate" class="date-input">
+                    <div class="quick-dates" id="quickDates"></div>
+                </div>
+            </div>
+
+            <div class="booking-box">
+                <h3>3. Select Showtime</h3>
+                <div class="showtime-list" id="showtimeList">
+                    <p style="color:#a4a4b0;font-size:13px;">Loading showtimes...</p>
+                </div>
+            </div>
+
+            <div class="booking-summary-bar">
+                <div>
+                    <p>Starting ticket price</p>
+                    <h3 id="ticketPrice">₹250</h3>
+                    <p id="selectedTheatre">Loading theatre...</p>
+                </div>
+                <button type="button" class="btn btn-primary continue-btn" id="continueBtn">
+                    Select Seats →
+                </button>
+            </div>
+
+            <p class="message" id="errorMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+                <p>Making movie booking smarter,<br>simpler and more enjoyable.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html">Movies</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 CineSmart. All Rights Reserved.</div>
+    </footer>
+
+    <script type="module" src="/js/movie-details.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/movies.css">
+</head>
+<body data-page="movies">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html" class="active">Movies</a>
+            <a href="index.html#recommendations">Recommendations</a>
+            <a href="index.html#food">Food &amp; Drinks</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <span class="tag">DISCOVER YOUR NEXT FAVOURITE</span>
+        <h1>Explore <span>Movies.</span></h1>
+        <p>
+            From action-packed blockbusters to unforgettable dramas,
+            discover movies, explore your favourites and book your
+            cinema experience with CineSmart.
+        </p>
+    </section>
+
+    <section class="search-section">
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="searchInput" placeholder="Search movie by title or genre...">
+            <button type="button" class="btn btn-primary" id="searchBtn">Search</button>
+        </div>
+    </section>
+
+    <section class="filter-section">
+        <h3 class="filter-heading">Explore by Genre</h3>
+
+        <div class="genre-filters">
+            <button type="button" class="genre active" data-genre="All">All</button>
+            <button type="button" class="genre" data-genre="Action">Action</button>
+            <button type="button" class="genre" data-genre="Drama">Drama</button>
+            <button type="button" class="genre" data-genre="Sci-Fi">Sci-Fi</button>
+            <button type="button" class="genre" data-genre="Comedy">Comedy</button>
+            <button type="button" class="genre" data-genre="Thriller">Thriller</button>
+        </div>
+
+        <div class="extra-filters">
+            <select id="languageFilter" aria-label="Filter by language">
+                <option value="All">All Languages</option>
+                <option value="English">English</option>
+                <option value="Hindi">Hindi</option>
+                <option value="Kannada">Kannada</option>
+            </select>
+
+            <select id="sortFilter" aria-label="Sort movies">
+                <option value="default">Sort By</option>
+                <option value="rating">Highest Rated</option>
+                <option value="az">Name: A to Z</option>
+            </select>
+        </div>
+    </section>
+
+    <section class="movies-section">
+        <div class="section-heading">
+            <h2>Available Movies</h2>
+            <span class="movie-count" id="movieCount">Loading...</span>
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+            <p class="loading-state">Loading movies catalog...</p>
+        </div>
+
+        <div class="no-results" id="noResults">
+            <h3>No Movies Found</h3>
+            <p>Try another movie name, genre or language.</p>
+            <button type="button" class="btn btn-primary" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+                <p>
+                    Making movie booking smarter,<br>
+                    simpler and more enjoyable.
+                </p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html">Movies</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 CineSmart. All Rights Reserved.</div>
+    </footer>
+
+    <script type="module" src="/js/movies.js"></script>
+</body>
+</html>

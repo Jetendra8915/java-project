@@ -1,0 +1,363 @@
+/* MOVIES CATALOG PAGE */
+
+.page-header {
+    padding: 65px 7% 35px;
+    background:
+        linear-gradient(90deg, #0b0b0f, rgba(11, 11, 15, 0.78)),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600") center/cover,
+        url("/assets/images/cinema-hero.svg") center/cover;
+}
+
+.page-header h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    margin-bottom: 15px;
+}
+
+.page-header h1 span {
+    color: var(--primary);
+}
+
+.page-header p {
+    color: #c1c1ca;
+    line-height: 1.7;
+    max-width: 600px;
+    font-size: 14px;
+}
+
+.filter-section {
+    padding: 20px 7% 30px;
+}
+
+.filter-heading {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.genre-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.extra-filters {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.extra-filters select {
+    background: var(--surface);
+    color: #ffffff;
+    border: 1px solid #363640;
+    border-radius: 7px;
+    padding: 12px 16px;
+    min-width: 180px;
+    outline: none;
+}
+
+.extra-filters option {
+    background: var(--surface);
+}
+
+.movies-section {
+    padding: 25px 7% 60px;
+}
+
+.movie-count {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 65px 15px;
+    color: var(--muted);
+}
+
+.no-results h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.no-results button {
+    margin-top: 18px;
+}
+
+/* MOVIE DETAILS & SHOW SELECTION */
+
+.movie-container {
+    padding: 20px 7% 50px;
+}
+
+.movie-main {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.poster {
+    width: 100%;
+    height: 420px;
+    border-radius: 13px;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.movie-info .tag {
+    margin-bottom: 18px;
+}
+
+.movie-info h1 {
+    font-size: clamp(30px, 5vw, 45px);
+    margin-bottom: 15px;
+}
+
+.movie-info h1 span {
+    color: var(--primary);
+}
+
+.movie-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.movie-meta-row .rating-text {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.movie-description {
+    max-width: 700px;
+    color: #b9b9c3;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.booking-section {
+    border-top: 1px solid var(--border);
+    padding-top: 40px;
+}
+
+.booking-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+.booking-box h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.theatre-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.theatre-card {
+    border: 1px solid var(--border);
+    background: #101016;
+    border-radius: 9px;
+    padding: 17px;
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    transition: 0.25s;
+    cursor: pointer;
+}
+
+.theatre-card:hover {
+    border-color: var(--primary);
+}
+
+.theatre-card.selected {
+    border: 1px solid var(--primary);
+    background: rgba(245, 185, 66, 0.08);
+}
+
+.theatre-card input {
+    accent-color: var(--primary);
+    margin-top: 4px;
+}
+
+.theatre-card h4 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.theatre-card p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.theatre-price {
+    color: var(--primary) !important;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.date-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+.date-input {
+    background: #101016;
+    border: 1px solid var(--border);
+    color: #ffffff;
+    padding: 12px 14px;
+    border-radius: 7px;
+    outline: none;
+    width: 220px;
+}
+
+.date-input:focus {
+    border-color: var(--primary);
+}
+
+.quick-dates {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.date-pill {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #101016;
+    color: #cccccc;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.date-pill.active,
+.date-pill:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: rgba(245, 185, 66, 0.09);
+}
+
+.showtime-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.showtime {
+    padding: 13px 20px;
+    background: #101016;
+    border: 1px solid var(--border);
+    color: #ffffff;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.25s;
+}
+
+.showtime:hover {
+    border-color: var(--primary);
+}
+
+.showtime.selected {
+    background: var(--primary);
+    color: #111111;
+    border-color: var(--primary);
+    font-weight: 700;
+}
+
+.booking-summary-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: #191820;
+    border: 1px solid #403344;
+    border-radius: 12px;
+    padding: 23px 28px;
+    margin-top: 25px;
+}
+
+.booking-summary-bar p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 7px;
+}
+
+.booking-summary-bar h3 {
+    font-size: 25px;
+    color: var(--primary);
+}
+
+.continue-btn {
+    padding: 15px 25px;
+    font-size: 14px;
+}
+
+.message {
+    color: var(--red);
+    font-size: 13px;
+    margin-top: 15px;
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    .movie-main {
+        grid-template-columns: 220px 1fr;
+        gap: 25px;
+    }
+
+    .poster {
+        height: 330px;
+    }
+
+    .theatre-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .page-header,
+    .filter-section,
+    .movies-section,
+    .movie-container {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .movie-main {
+        grid-template-columns: 1fr;
+    }
+
+    .poster {
+        max-width: 250px;
+        height: 350px;
+    }
+
+    .extra-filters select,
+    .date-input {
+        width: 100%;
+    }
+}

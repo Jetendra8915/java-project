@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | CineSmart</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body data-page="profile">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Cine<span>Smart.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="profile-container" id="profilePage">
+        <div class="page-heading">
+            <h1>My <span>Profile.</span></h1>
+            <p>Manage your CineSmart account and loyalty rewards.</p>
+        </div>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>Account Details</h2>
+                <button type="button" class="btn btn-primary" id="editProfileBtn">Edit Profile</button>
+            </div>
+
+            <div class="row"><span>Full Name</span><strong id="uName">Loading...</strong></div>
+            <div class="row"><span>Email Address</span><strong id="uEmail">Loading...</strong></div>
+            <div class="row"><span>Phone Number</span><strong id="uPhone">Loading...</strong></div>
+
+            <form id="editForm" class="edit-form">
+                <div class="form-group">
+                    <label for="editName">Full Name</label>
+                    <input type="text" id="editName" required>
+                </div>
+                <div class="form-group">
+                    <label for="editEmail">Email Address</label>
+                    <input type="email" id="editEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="editPhone">Phone Number</label>
+                    <input type="tel" id="editPhone">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <button type="button" class="btn btn-secondary" id="cancelEditBtn">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card"><p>Total Bookings</p><h2 id="totalBookings">0</h2></div>
+            <div class="stat-card"><p>Confirmed Bookings</p><h2 id="confirmedBookings">0</h2></div>
+            <div class="stat-card"><p>Total Tickets</p><h2 id="totalTickets">0</h2></div>
+        </section>
+
+        <section class="points-banner">
+            <div>
+                <p>CINESMART LOYALTY BALANCE</p>
+                <h2 id="uPoints">0 Points</h2>
+                <p style="margin-top:8px;">Earn reward points with every confirmed booking.</p>
+            </div>
+            <div><span style="font-size:38px;">🏆</span></div>
+        </section>
+
+        <section class="card">
+            <h2 style="margin-bottom:12px;">Account Settings</h2>
+            <p class="empty-text">
+                Your CineSmart profile, loyalty balance, and booking history are persisted in the backend database.
+            </p>
+            <div class="logout-section">
+                <button type="button" class="btn btn-danger" id="logoutBtn">Logout</button>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

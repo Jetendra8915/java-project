@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b1710"/>
+      <stop offset="55%" stop-color="#181214"/>
+      <stop offset="100%" stop-color="#0b0b0f"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#ff9933" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#f5b942" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b0b0f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#forest)"/>
+  <rect width="400" height="600" fill="url(#fire)"/>
+  <rect x="18" y="18" width="364" height="564" rx="14" fill="none" stroke="#f5b942" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="200" cy="220" r="68" fill="none" stroke="#f5b942" stroke-width="4" stroke-opacity="0.8"/>
+  <circle cx="200" cy="220" r="46" fill="none" stroke="#ff7a29" stroke-width="3" stroke-opacity="0.7"/>
+  <path d="M200 162 L214 210 L262 210 L223 238 L238 284 L200 256 L162 284 L177 238 L138 210 L186 210 Z" fill="#f5b942" fill-opacity="0.88"/>
+  <text x="200" y="375" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="4">KANTARA</text>
+  <text x="200" y="415" text-anchor="middle" fill="#f5b942" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">A LEGEND OF THE FOREST</text>
+  <text x="200" y="520" text-anchor="middle" fill="#a4a4b0" font-family="Inter, Arial, sans-serif" font-size="13">KANNADA • ACTION • DRAMA</text>
+</svg>
